@@ -1,0 +1,14 @@
+{
+  "name": "Blocks rise", "fps": 12, "width": 640, "height": 360, "frames": 12,
+  "background": [0.07, 0.025, 0.07],
+  "objects": [
+    {"name": "Left", "shape": "cube", "color": [0.8, 0.1, 0.3], "keys": [
+      {"frame": 1, "position": [-1.7, 0, -0.8], "scale": [0.55, 0.55, 0.55]},
+      {"frame": 12, "position": [-1.7, 0, 0.4], "rotation": [0, 0, 45], "scale": [0.55, 0.55, 1.4]}
+    ]},
+    {"name": "Right", "shape": "cube", "color": [0.15, 0.8, 0.5], "keys": [
+      {"frame": 1, "position": [0.2, 0, -0.8], "scale": [0.55, 0.55, 0.55]},
+      {"frame": 12, "position": [0.2, 0, 0], "rotation": [0, 0, 20], "scale": [0.55, 0.55, 1.2]}
+    ]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Orbit study", "fps": 12, "width": 640, "height": 360, "frames": 12,
+  "background": [0.025, 0.04, 0.09],
+  "objects": [
+    {"name": "Core", "shape": "sphere", "color": [0.12, 0.48, 0.9], "keys": [
+      {"frame": 1, "position": [0, 0, 0], "scale": [0.8, 0.8, 0.8]},
+      {"frame": 12, "position": [0, 0, 0], "scale": [1, 1, 1]}
+    ]},
+    {"name": "Ring", "shape": "torus", "color": [1, 0.3, 0.08], "keys": [
+      {"frame": 1, "position": [0, 0, 0], "rotation": [20, 0, 0], "scale": [1.5, 1.5, 1.5]},
+      {"frame": 12, "position": [0, 0, 0], "rotation": [160, 60, 90], "scale": [1.5, 1.5, 1.5]}
+    ]}
+  ]
+}
